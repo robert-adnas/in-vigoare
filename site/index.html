@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B1B18" media="(prefers-color-scheme: dark)">
+<title>Încă în vigoare</title>
+<meta name="description" content="Povești scurte, cu surse, despre reguli vechi care produc efecte și azi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Crect x='3' y='11' width='26' height='10' rx='3' fill='%23FFE84D'/%3E%3Cpath d='M5 7h22M5 16h22M5 25h13' stroke='%23000' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<div class="app" id="app" data-view="home">
+  <div class="index">
+    <header class="bar">
+      <a class="wordmark" href="#harta">Încă în vigoare</a>
+      <a class="bar__link" href="#sublinieri">Sublinieri</a>
+    </header>
+    <div class="map" id="map" role="img" aria-label="Harta lumii, desenată din linii orizontale, ca rândurile unui text. Locurile marcate sunt poveștile din lista de mai jos."></div>
+    <nav class="list" id="list" aria-label="Povești"></nav>
+  </div>
+  <main class="pane" id="pane" tabindex="-1"></main>
+</div>
+
+<noscript><p class="notice">Harta și poveștile au nevoie de JavaScript.</p></noscript>
+<script>
+  // Opened straight from the disk, a browser refuses to load modules and data. Say so instead of staying blank.
+  if (location.protocol === 'file:') document.getElementById('list').innerHTML = '<p class="notice">Site-ul nu merge deschis direct din fișier. Rulează <code>npm run dev</code> în folderul proiectului și deschide adresa afișată.</p>';
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

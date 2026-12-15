@@ -1,0 +1,43 @@
+# dependențe și build local
+node_modules/
+*.log
+*.tmp
+
+# fișiere de sistem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# secrete și configurări locale
+.env
+.env.*
+*.local
+
+# instrucțiuni și configurări pentru unelte AI (rămân doar pe disc)
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.cursorrules
+.codex/
+.copilot/
+.agents/
+.augment/
+.impeccable/
+.superdesign/
+.windsurf/
+.aider*
+.github/copilot-instructions.md
+
+# editori
+.vscode/
+.idea/
+
+# arhive și exporturi
+*.zip
+
+# drafturi nerevizuite și resturi locale
+content/drafts/
+_to_delete/

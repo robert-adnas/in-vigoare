@@ -1,0 +1,570 @@
+{
+  "stories": [
+    {
+      "id": "noua-zeelanda",
+      "status": "planned",
+      "year": 1840,
+      "place": "Noua Zeelandă",
+      "title": "Un tratat, două înțelesuri",
+      "country": "554",
+      "at": [
+        174.1,
+        -35.3
+      ]
+    },
+    {
+      "id": "paraguay",
+      "status": "planned",
+      "year": 1864,
+      "place": "Paraguay",
+      "title": "Războiul pe care nimeni nu-l poate număra",
+      "country": "600",
+      "at": [
+        -57.6,
+        -25.3
+      ]
+    },
+    {
+      "id": "svalbard",
+      "status": "published",
+      "year": 1920,
+      "place": "Svalbard",
+      "title": "Pământ norvegian, fără vize",
+      "country": "578",
+      "at": [
+        15.6,
+        78.2
+      ],
+      "box": [
+        10,
+        74,
+        35,
+        81
+      ],
+      "verified": "2026-12",
+      "map": {
+        "center": [
+          20,
+          79
+        ],
+        "widthKm": 3600,
+        "caption": "Svalbard, între Norvegia continentală și Polul Nord.",
+        "labels": [
+          {
+            "name": "Svalbard",
+            "at": [
+              8.5,
+              78.4
+            ],
+            "align": "right"
+          },
+          {
+            "name": "Polul Nord",
+            "at": [
+              0,
+              90
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Groenlanda",
+            "at": [
+              -30,
+              76.5
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Norvegia",
+            "at": [
+              19.5,
+              69.4
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Rusia",
+            "at": [
+              36,
+              68.2
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      "lead": "În Svalbard te poți muta fără viză și fără permis de muncă, orice pașaport ai avea. Pământul e al Norvegiei, dar un tratat din 1920 îi interzice să facă deosebiri între cetățenii statelor care l-au semnat.",
+      "sections": [
+        {
+          "heading": "Regula",
+          "html": "<p>Tratatul semnat la Paris la 9 februarie 1920 recunoaște „suveranitatea deplină și absolută” a Norvegiei asupra arhipelagului. Condițiile vin în articolele următoare. Cetățenii tuturor statelor semnatare au acces liber, pot pescui și vâna în aceleași condiții și pot face minerit și comerț „pe picior de egalitate absolută”. Taxele strânse acolo se cheltuie numai acolo. Baze navale și fortificații nu se construiesc, iar arhipelagul nu poate fi folosit în „scopuri de război”.</p><p>În practică, ușa e deschisă tuturor: legea norvegiană a imigrației nu se aplică în Svalbard, deci niciun străin nu are nevoie de viză sau de permis de ședere. Rămâne o condiție, aceeași și pentru norvegieni: să ai din ce trăi. Pe cine nu are, guvernatorul îl poate trimite înapoi. O viză îți poate trebui doar pe drum: cine are nevoie de viză Schengen trebuie s-o aibă ca să treacă prin Norvegia continentală.</p>"
+        },
+        {
+          "heading": "De unde vine",
+          "html": "<p>Înainte de tratat, arhipelagul, numit atunci Spitsbergen, era socotit terra nullius, pământul nimănui. În secolul al XVII-lea veniseră balenierii olandezi și englezi, apoi vânătorii ruși de blănuri. După 1900 au venit companiile de cărbune, iar odată cu ele întrebarea cui îi aparțin zăcămintele.</p><p>Soluția a propus-o Norvegia la conferința de pace de după Primul Război Mondial: suveranitate norvegiană, cu condiții. Rusia nu avea atunci un guvern recunoscut și n-a semnat, dar un articol le-a păstrat rușilor aceleași drepturi până la aderare. Tratatul a intrat în vigoare la 14 august 1925 și are azi aproape 50 de state părți.</p>"
+        },
+        {
+          "heading": "Ce s-a schimbat și ce nu",
+          "html": "<p>Textul a rămas neschimbat. În schimb, Norvegia a înăsprit tot ce ținea de ea. Politica ei oficială spune că Longyearbyen, orașul principal, nu e o comunitate „din leagăn până în mormânt”: un străin fără legături cu continentul nu are dreptul la îngrijire de lungă durată, iar anii petrecuți în arhipelag nu-i dau drept de ședere în restul Norvegiei.</p><p>Din 2022, străinii mai pot vota la alegerile locale doar dacă au locuit trei ani într-o comună de pe continent; înainte ajungeau trei ani în Svalbard. La alegerile din 2023, cam o treime dintre locuitorii din Longyearbyen au rămas fără vot, potrivit Barents Observer.</p>"
+        },
+        {
+          "heading": "De ce ține și azi",
+          "html": "<p>Pentru că actul care îi leagă mâinile Norvegiei e același care îi dă arhipelagul, iar o schimbare ar cere acordul părților. Nici Rusia nu-i contestă suveranitatea, a spus în 2026 ambasadorul ei la Oslo; vrea doar, spune el, „să aducă claritate” în felul în care e exercitată. Disputele s-au mutat așadar la margini.</p><p>Prima margine e marea. Norvegia susține că egalitatea se oprește la apele teritoriale, iar în 2023 plenul Curții ei Supreme i-a dat dreptate, într-un proces pornit de un armator leton care voia să prindă crabi de zăpadă pe platoul continental. A doua e articolul despre război: ambasadorul rus acuză Norvegia că îi „estompează limitele”, iar guvernul norvegian respinge acuzația.</p>"
+        },
+        {
+          "heading": "Ce explică azi",
+          "html": "<p>Cifrele, mai întâi. La 1 ianuarie 2026, în Svalbard trăiau 2.904 oameni cu 66 de cetățenii, iar norvegienii erau doar 55%. Guvernatorul însuși spune că dreptul de acces al cetățenilor din statele semnatare face foarte greu de ținut sub control alcătuirea populației.</p><p>Apoi nava. Vasul rusesc Professor Molchanov face curse directe din Murmansk la Barentsburg, orașul minier al companiei de stat ruse Arktikugol, zece programate în 2026; cine vine pe mare nu trece prin Schengen, deci nu are nevoie de nicio viză. În septembrie 2026, guvernatorul a pus sechestru pe navă în port, la cererea companiei ucrainene Naftogaz, care are de încasat despăgubiri de la statul rus, și în baza unei hotărâri judecătorești. După șaisprezece zile, guvernul norvegian a adoptat o regulă care limitează sechestrul asupra bunurilor de care depinde aprovizionarea așezărilor din arhipelag, inclusiv a celor rusești. Pentru nava deja reținută, a precizat ministerul, regula nu schimbă nimic.</p>"
+        }
+      ],
+      "takeaway": "Un stat poate fi suveran peste un teritoriu fără să poată alege singur cine are voie să trăiască acolo.",
+      "sources": [
+        {
+          "label": "Textul tratatului din 1920, la Universitatea din Oslo",
+          "url": "https://www.jus.uio.no/english/services/library/treaties/01/1-11/svalbard-treaty.xml"
+        },
+        {
+          "label": "Guvernatorul din Svalbard, despre intrare și ședere",
+          "url": "https://www.sysselmesteren.no/en/entry-and-residence/"
+        },
+        {
+          "label": "Parlamentul norvegian, despre istoria tratatului",
+          "url": "https://www.stortinget.no/en/In-English/About-the-Storting/historical-highlights/the-svalbard-treaty/"
+        },
+        {
+          "label": "Guvernul norvegian, cartea albă despre Svalbard din 2024",
+          "url": "https://www.regjeringen.no/en/documents/meld.-st.-26-2023-2024/id3041130/?ch=4"
+        },
+        {
+          "label": "Barents Observer, despre alegerile locale din 2023",
+          "url": "https://thebarentsobserver.com/en/2023/10/local-elections-svalbard-are-held-first-time-new-restrictions-foreigners"
+        },
+        {
+          "label": "Curtea Supremă a Norvegiei, hotărârea din 2023 despre platoul continental",
+          "url": "https://www.domstol.no/en/supremecourt/rulings/2023/supreme-court-civil-cases/HR-2023-491-P/"
+        },
+        {
+          "label": "CNN, despre tensiunile din 2026",
+          "url": "https://edition.cnn.com/2026/07/10/climate/svalbard-greenland-geopolitics-russia-china-melting-ice"
+        },
+        {
+          "label": "High North News, cifrele populației și declarațiile guvernatorului",
+          "url": "https://en.highnorthnews.com/politics/governor-of-svalbard-building-preparedness-has-been-the-top-priority-during-my-term/1125902"
+        },
+        {
+          "label": "Barents Observer, despre cursele directe din Murmansk",
+          "url": "https://www.thebarentsobserver.com/news/governor-gives-high-priority-to-monitoring-russias-svalbard-voyages/446477"
+        },
+        {
+          "label": "Barents Observer, despre nava sechestrată și noua regulă",
+          "url": "https://www.thebarentsobserver.com/news/norway-makes-it-harder-for-ukraine-to-seize-russian-ships-at-svalbard/458346"
+        }
+      ],
+      "words": 659
+    },
+    {
+      "id": "turcia",
+      "status": "published",
+      "year": 1928,
+      "place": "Turcia",
+      "title": "Alfabetul schimbat prin lege",
+      "country": "792",
+      "at": [
+        32.9,
+        39.9
+      ],
+      "verified": "2026-12",
+      "map": {
+        "center": [
+          35.5,
+          39.5
+        ],
+        "widthKm": 2600,
+        "caption": "Turcia, cu Ankara în centru.",
+        "labels": [
+          {
+            "name": "Turcia",
+            "at": [
+              34.5,
+              39.2
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Grecia",
+            "at": [
+              22.3,
+              39.6
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Bulgaria",
+            "at": [
+              25.3,
+              42.8
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Georgia",
+            "at": [
+              43.6,
+              42
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Iran",
+            "at": [
+              47,
+              34.8
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Irak",
+            "at": [
+              43.5,
+              33.3
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Siria",
+            "at": [
+              38.6,
+              34.9
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      "lead": "Un tată din İzmir a vrut să-și numească fiul Ciwan, un nume kurd frecvent. Registrul civil a refuzat, pentru că litera w nu există în alfabetul turc, iar în 2022 Curtea Constituțională a decis, în unanimitate, că refuzul nu încalcă niciun drept. Motivul e o lege din 1928.",
+      "sections": [
+        {
+          "heading": "Regula",
+          "html": "<p>Legea nr. 1353 a fost adoptată la 1 noiembrie 1928 și publicată în Monitorul Oficial două zile mai târziu. A înlocuit scrierea arabă a turcei cu una latină, a cerut litere turcești în toate instituțiile și organizațiile, și pe cele private, și a interzis predarea în vechile litere. Alfabetul turc are 29 de litere: față de cel latin obișnuit îi lipsesc q, w și x, iar are în plus ç, ğ, ı, ö, ş și ü.</p>"
+        },
+        {
+          "heading": "De unde vine",
+          "html": "<p>Reforma a mers repede. Atatürk a prezentat literele noi în public la 9 august 1928, la o gală din Gülhane. Funcționarii au fost examinați pe ele între 8 și 25 octombrie, iar legea a venit pe 1 noiembrie. Argumentul principal era că scrierea arabă reda prost vocalele turcei.</p>"
+        },
+        {
+          "heading": "Ce s-a schimbat și ce nu",
+          "html": "<p>Citirea s-a răspândit încet: după recensăminte, 10,5% dintre locuitori știau carte în 1927 și 20,4% în 1935. Legea, în schimb, n-a mai fost atinsă. O circulară din 2003 cere ca numele din registrul civil să fie scrise cu alfabetul turc, adică fără q, w și x. În 2013, aceste litere au fost permise în public, dar nu au intrat în alfabet. Potrivit presei turcești, numele kurde care le conțin au continuat să fie refuzate, iar mulți kurzi au primit lângă numele lor un al doilea nume turcesc.</p>"
+        },
+        {
+          "heading": "De ce ține și azi",
+          "html": "<p>Constituția din 1982 are un articol, al 174-lea, care enumeră „legile de reformă” ale lui Atatürk. Nicio prevedere a constituției nu poate fi interpretată ca făcându-le neconstituționale, iar Legea 1353 e pe listă. Instanțele au tratat-o ca atare. În 2010, Curtea Europeană a Drepturilor Omului a decis, în cazul Taşkın și alții împotriva Turciei, că refuzul de a înscrie nume cu x, q sau w nu încalcă dreptul la viață privată. Curtea Constituțională a ajuns la aceeași concluzie în 2022, în cazul Ciwan, născut în 2014: tatăl nu fusese împiedicat să-și numească fiul în cultura lui, iar numele putea fi scris „Civan”.</p>"
+        },
+        {
+          "heading": "Ce explică azi",
+          "html": "<p>În septembrie 2024, la Baku, o comisie a statelor turcice a convenit asupra unui alfabet latin comun de 34 de litere. Cele cinci litere în plus față de alfabetul turc includ exact q, w și x. La 6 noiembrie 2024, președintele Erdoğan a spus la Bișkek că Turcia e gata să-l adopte. Câteva zile mai târziu, un membru al comisiei, Mustafa Öner, a declarat pentru Hürriyet Daily News că literele acestea nu vor intra în alfabetul turc, ci sunt pentru alte state turcice. În octombrie 2025, la Gabala, Erdoğan a oferit liderilor un roman tipărit în noul alfabet comun. Nu am găsit nicio schimbare a legii sau a alfabetului oficial turc până în decembrie 2026.</p><p>Așa ajunge statul să promoveze în afară literele pe care legea le ține, în interior, afară din numele unor cetățeni.</p>"
+        }
+      ],
+      "takeaway": "Un alfabet impus prin lege nu rămâne în cărți: ajunge la registrul civil, adică la numele pe care îl poate purta un copil.",
+      "sources": [
+        {
+          "label": "Duvar English, despre decizia Curții Constituționale (25 aprilie 2022)",
+          "url": "https://www.duvarenglish.com/turkish-top-court-finds-no-violation-in-banning-letter-w-from-kurdish-names-news-60823"
+        },
+        {
+          "label": "Constituția Turciei din 1982, articolul 174",
+          "url": "https://constitution.org/1-Constitution/cons/turkey/part5.htm"
+        },
+        {
+          "label": "Legea nr. 1353, text în engleză",
+          "url": "https://axl.cefan.ulaval.ca/asie/turquie-loi-1928.htm"
+        },
+        {
+          "label": "CEDO, Taşkın împotriva Turciei, decizia de admisibilitate din 2008",
+          "url": "https://lagen.nu/dom/echr/001-86973"
+        },
+        {
+          "label": "Law Pluralism, despre hotărârea CEDO din 2 februarie 2010",
+          "url": "https://www.lawpluralism.unimib.it/en/oggetti/431-kemal-taskin-c-turchia-n-30206-04-e-altri-corte-edu-seconda-sezione-2-febbraio-2010"
+        },
+        {
+          "label": "Wikipedia, despre reforma alfabetului",
+          "url": "https://en.wikipedia.org/wiki/Turkish_alphabet_reform"
+        },
+        {
+          "label": "Mental Floss, despre literele q, w și x",
+          "url": "https://www.mentalfloss.com/article/74307/name-countries-contain-letter-q"
+        },
+        {
+          "label": "Duvar English, despre propunerea de alfabet comun (6 noiembrie 2024)",
+          "url": "https://www.duvarenglish.com/turkey-ready-to-add-5-new-letters-to-alphabet-erdogan-says-news-65214"
+        },
+        {
+          "label": "Hürriyet Daily News, despre alfabetul turc neschimbat (11 noiembrie 2024)",
+          "url": "https://www.hurriyetdailynews.com/amp/turkish-script-unaffected-as-turkic-states-to-unify-alphabets-202468"
+        },
+        {
+          "label": "24.kg, despre cartea în alfabetul comun",
+          "url": "https://24.kg/english/346571_Erdoan_presents_Turkic_leaders_with_book_printed_in_common_Turkic_alphabet"
+        }
+      ],
+      "words": 519
+    },
+    {
+      "id": "liban",
+      "status": "published",
+      "year": 1932,
+      "place": "Liban",
+      "title": "Țara care nu se mai numără",
+      "country": "422",
+      "at": [
+        35.5,
+        33.9
+      ],
+      "verified": "2026-12",
+      "map": {
+        "center": [
+          35,
+          33.5
+        ],
+        "widthKm": 1580,
+        "caption": "Libanul, pe coasta de est a Mediteranei.",
+        "labels": [
+          {
+            "name": "Liban",
+            "at": [
+              34.9,
+              33.9
+            ],
+            "align": "right"
+          },
+          {
+            "name": "Turcia",
+            "at": [
+              33.6,
+              37.9
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Siria",
+            "at": [
+              38.6,
+              35
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Iordania",
+            "at": [
+              36.7,
+              30.9
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Israel",
+            "at": [
+              34.3,
+              31.6
+            ],
+            "align": "right"
+          },
+          {
+            "name": "Egipt",
+            "at": [
+              30.4,
+              29.3
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Cipru",
+            "at": [
+              32.1,
+              34.95
+            ],
+            "align": "right"
+          }
+        ]
+      },
+      "lead": "Din 1932, nimeni nu mai știe oficial câți libanezi există și de ce religie sunt. Nu e neglijență: recensământul lipsește cu intenție.",
+      "sections": [
+        {
+          "heading": "Regula",
+          "html": "<p>Cele trei funcții de vârf au, din 1943, fiecare religia ei: un creștin maronit la președinție, un musulman sunnit în fruntea guvernului, un musulman șiit la conducerea parlamentului. Înțelegerea, numită Pactul Național, n-a fost niciodată pusă pe hârtie.</p><p>În total, 18 confesiuni au recunoaștere oficială, iar parlamentul nu are niciun loc „liber”: toate cele 128 de mandate sunt împărțite dinainte între ele. Aceeași logică împarte și miniștrii, și posturile din administrație.</p>"
+        },
+        {
+          "heading": "De unde vin cifrele",
+          "html": "<p>Recensământul din 1932, făcut sub mandat francez, a dat rețeta: o majoritate creștină la limită și, de aici, șase locuri în parlament pentru creștini la fiecare cinci pentru musulmani.</p><p>Numărătoarea avea însă o problemă de fabricație. În ea au intrat și emigranți plecați de ani buni, majoritatea creștini, iar mulți cercetători văd aici o umflare voită a cifrelor maronite. Cercetătoarea Rania Maktabi merge mai departe: după ea, musulmanii erau majoritari încă de la crearea statului.</p>"
+        },
+        {
+          "heading": "Ce s-a schimbat și ce nu",
+          "html": "<p>Emigrația și natalitatea mai ridicată a musulmanilor au mutat între timp balanța. A urmat un război civil de 15 ani, în care împărțirea puterii a fost una dintre mize.</p><p>Acordul de la Taif, care i-a pus capăt în 1989, a ajustat regula fără s-o schimbe: locurile din parlament au trecut de la 6:5 la jumătate-jumătate, iar o parte din puterile președintelui maronit s-au mutat la premierul sunnit și la guvern. Recensământ tot nu s-a făcut. Paritatea e o cifră convenită, nu una măsurată.</p>"
+        },
+        {
+          "heading": "De ce nu se numără nici azi",
+          "html": "<p>Pentru că orice cifră nouă ar deveni pe loc o revendicare. Estimările neoficiale îi dau pe creștini la cel mult 35% din populație, în timp ce regula le rezervă jumătate din parlament.</p><p>Cine vrea cifre se uită în listele electorale: în 2016, ele arătau trei comunități de mărimi apropiate, șiiți 29%, sunniți 28% și maroniți 21% dintre alegători. În 2023, o simplă cifră, vreo 19% creștini, rostită de premierul de atunci, a fost de ajuns pentru o dezmințire imediată din partea Patriarhiei maronite.</p><p>O numărătoare completă ar exista, de fapt, în sertarul unei firme private de sondaje, al cărei șef refuză s-o publice; cu cifre reale, crede el, „Libanul n-ar mai fi Liban”. Susținătorii formulei invocă un rezultat: Libanul a trecut prin războiul din Siria vecină fără o nouă conflagrație confesională.</p><p>De numărat, statul știe. În 2017 a făcut primul recensământ al refugiaților palestinieni și a găsit 174.422, mult sub cei circa 450.000 din evidențele ONU. Pe propriii cetățeni i-a lăsat nenumărați.</p>"
+        },
+        {
+          "heading": "Ce explică azi",
+          "html": "<p>Blocajele. Când fiecare comunitate mare are funcția ei și nimic important nu trece fără acordul celorlalte, pauzele devin lungi. Alegerea ultimului președinte a durat din octombrie 2022 până în ianuarie 2025 și a cerut 13 ședințe de vot.</p><p>Alegerile parlamentare din mai 2026 n-au mai avut loc: în martie, pe fondul războiului dintre Israel și Hezbollah, deputații și-au acordat singuri încă doi ani de mandat, până în 2028.</p><p>Formula din 1943 e respectată și azi la literă: Joseph Aoun, președintele, e maronit; Nawaf Salam, premierul, e sunnit; Nabih Berri, șiit, conduce parlamentul din 1992. Desființarea sistemului confesional figurează în constituție ca obiectiv național. Fără o numărătoare, însă, orice altă împărțire ar porni de la cifre pe care nimeni nu le poate dovedi.</p>"
+        }
+      ],
+      "takeaway": "Un stat poate alege să nu știe ceva despre sine atunci când necunoașterea ține echilibrul.",
+      "sources": [
+        {
+          "label": "The Nation, despre recensământul imposibil",
+          "url": "https://www.thenation.com/article/archive/lebanon-census/"
+        },
+        {
+          "label": "Carnegie, despre prelungirea mandatului parlamentului",
+          "url": "https://carnegieendowment.org/middle-east/diwan/2026/03/lebanons-parliament-extends-its-term-under-fire"
+        },
+        {
+          "label": "NPR, despre alegerea președintelui după doi ani",
+          "url": "https://www.npr.org/2025/01/09/nx-s1-5253928/lebanon-election-president-joseph-aoun"
+        },
+        {
+          "label": "AsiaNews, despre războiul cifrelor",
+          "url": "https://www.asianews.it/en/middle-east/lebanon/lebanese-christians-the-balance-of-power-and-the-war-of-numbers-over-the-exodus"
+        }
+      ],
+      "words": 550
+    },
+    {
+      "id": "elvetia",
+      "status": "published",
+      "year": 1971,
+      "place": "Elveția",
+      "title": "Votul femeilor, hotărât de bărbați",
+      "country": "756",
+      "at": [
+        7.4,
+        46.9
+      ],
+      "verified": "2026-12",
+      "map": {
+        "center": [
+          8.2,
+          46.8
+        ],
+        "widthKm": 1100,
+        "caption": "Elveția, cu Appenzell în nord-est.",
+        "labels": [
+          {
+            "name": "Elveția",
+            "at": [
+              7.6,
+              46.6
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Appenzell",
+            "at": [
+              9.45,
+              47.22
+            ],
+            "align": "right"
+          },
+          {
+            "name": "Germania",
+            "at": [
+              9.8,
+              49.3
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Franța",
+            "at": [
+              4.3,
+              47.4
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Italia",
+            "at": [
+              9.6,
+              44.9
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Austria",
+            "at": [
+              13.3,
+              47.4
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      "lead": "Elvețiencele au putut vota la nivel federal abia din 1971. Parlamentul nu le putea da singur acest drept: constituția se schimbă doar prin votul poporului, iar poporul cu drept de vot erau bărbații.",
+      "sections": [
+        {
+          "heading": "Regula",
+          "html": "<p>Orice schimbare a constituției federale trece obligatoriu printr-un vot și are nevoie de două majorități: a votanților și a cantoanelor. Iar cine are drept de vot scria chiar în constituție.</p><p>Unele femei au cerut doar o altă citire a textului: „elvețienii” să însemne și elvețiencele. Tribunalul Federal a refuzat în 1923, în 1928 și din nou în anii 1950, când a scris că o asemenea lectură ar contrazice voința limpede a celor care făcuseră constituția. Rămânea o singură cale, votul. La care participau doar bărbații.</p>"
+        },
+        {
+          "heading": "Cât a durat",
+          "html": "<p>Prima cerere e din 1868, la Zürich. În 1929, o petiție cu 249.237 de semnături n-a dus nicăieri. După al Doilea Război Mondial, când Germania, Austria, Franța și Italia le dăduseră deja femeilor drept de vot, bărbații din opt cantoane au votat pe rând împotrivă.</p><p>Primul vot federal a venit la 1 februarie 1959, după ce parlamentul aprobase proiectul: 66,9% împotrivă. Doar în Vaud, Neuchâtel și Geneva majoritatea a spus da, iar cele trei cantoane au introdus votul femeilor la ele acasă.</p>"
+        },
+        {
+          "heading": "Ce s-a schimbat și ce nu",
+          "html": "<p>În 1968, guvernul a vrut să semneze Convenția Europeană a Drepturilor Omului cu o excepție tocmai pentru drepturile politice ale femeilor. Protestele l-au făcut să organizeze un nou vot. La 7 februarie 1971, 65,7% dintre votanți, toți bărbați, au spus da, la 53 de ani după Germania și la 27 după Franța.</p><p>Regula a rămas neatinsă, iar în cantoane a mai lucrat două decenii. În Appenzell Innerrhoden se votează cu mâna ridicată, într-o adunare anuală în piața orașului. Bărbații de acolo au refuzat de trei ori, ultima dată în primăvara lui 1990. În noiembrie, Tribunalul Federal a hotărât că egalitatea dintre femei și bărbați, intrată în constituție în 1981, se aplică și acolo. În ultimul canton, votul femeilor a venit de la judecători, nu de la alegători.</p>"
+        },
+        {
+          "heading": "De ce ține și azi",
+          "html": "<p>Pentru că mecanismul e același. Constituția se schimbă doar prin vot, deci și întrebarea cine are drept de vot ajunge tot la cei care îl au deja. Corpul electoral se lărgește numai dacă cei dinăuntru sunt de acord.</p>"
+        },
+        {
+          "heading": "Ce explică azi",
+          "html": "<p>La sfârșitul lui 2025, 27,7% dintre locuitorii Elveției nu aveau cetățenie elvețiană, deci nici drept de vot la nivel federal. La nivel cantonal, străinii votează doar în Neuchâtel și Jura. În 2024 și 2025, alegătorii au refuzat să le dea acest drept la Geneva (61% împotrivă), la Basel (56%), în Vaud (64%) și în Appenzell Ausserrhoden (73%).</p><p>Urmează întrebarea vecină. La 28 februarie 2027 se votează o inițiativă populară care ar face din cetățenie un drept după cinci ani de ședere legală, în loc de cel puțin zece, cu aceleași câteva condiții în toată țara. Guvernul și parlamentul recomandă respingerea ei. Susținătorii spun că un sfert din populație nu poate lua parte la decizii; adversarii, că integrarea se face în comune și că regulile de azi funcționează. Fiind o schimbare a constituției, are nevoie de aceleași două majorități.</p>"
+        }
+      ],
+      "takeaway": "Când dreptul de vot se dă prin vot, cei care îl au hotărăsc cine îl mai primește.",
+      "sources": [
+        {
+          "label": "Parlamentul elvețian, despre drumul spre votul femeilor",
+          "url": "https://www.parlament.ch/en/%C3%BCber-das-parlament/political-women/conquest-of-equal-rights/women-suffrage"
+        },
+        {
+          "label": "Biblioteca Națională a Elveției, despre votul din 1971",
+          "url": "https://www.nb.admin.ch/snl/en/home/research/all-questions/weg-frauenstimmrecht.html"
+        },
+        {
+          "label": "ch.ch, despre majoritatea votanților și a cantoanelor",
+          "url": "https://www.ch.ch/en/votes-and-elections/votes/popular-majority-and-majority-of-the-cantons"
+        },
+        {
+          "label": "Legal Anthology Switzerland, despre hotărârile Tribunalului Federal",
+          "url": "https://www.legalanthology.ch/?p=9503"
+        },
+        {
+          "label": "Swissinfo, despre Appenzell Innerrhoden",
+          "url": "https://www.swissinfo.ch/eng/politics/a-visit-to-appenzell-inner-rhodes-the-last-canton-to-grant-women-the-vote-in-switzerland/46328984"
+        },
+        {
+          "label": "Schweizdaten, cu cifrele Oficiului Federal de Statistică pentru 2025",
+          "url": "https://schweizdaten.com/en/bevoelkerung"
+        },
+        {
+          "label": "The Local, despre voturile de la Geneva și Basel din 2024",
+          "url": "https://www.thelocal.ch/20241127/analysis-is-it-fair-foreign-residents-dont-have-more-say-in-switzerland"
+        },
+        {
+          "label": "The Local, despre voturile cantonale din 2025",
+          "url": "https://www.thelocal.ch/20251202/why-shouldnt-foreign-residents-in-switzerland-have-more-voting-rights/"
+        },
+        {
+          "label": "Guvernul elvețian, despre votul din 28 februarie 2027",
+          "url": "https://www.admin.ch/de/newnsb/jySr77K8EibE"
+        },
+        {
+          "label": "Watson, despre dezbaterea din parlament",
+          "url": "https://www.watson.ch/schweiz/gesellschaft-politik/363210591-parlament-lehnt-einfachere-einbuergerung-in-der-schweiz-ab"
+        }
+      ],
+      "words": 520
+    }
+  ]
+}

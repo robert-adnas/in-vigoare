@@ -1,0 +1,444 @@
+/*
+  The world as an underlined text.
+  Land is drawn as rows of text, the places with a story are highlighter strokes over those rows,
+  and the same highlighter marks the story being read and its one sentence worth keeping.
+  Black on white, one typeface in two widths, no cards, no shadows. The highlighter is the only colour.
+*/
+
+/* ── Tokens ───────────────────────────────────────────────────────────── */
+
+:root {
+  --paper: #FFFFFF;
+  --ink: #000000;
+  --muted: #62615A;      /* secondary text */
+  --line: #96958D;       /* the rows the land is drawn with */
+  --label: #45443F;      /* names on the small maps */
+  --marker: #FFE84D;     /* the highlighter; change it here and everything follows */
+  --on-marker: #000000;
+  --font: Archivo, Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1B1B18;
+    --ink: #F5F4EE;
+    --muted: #A8A79E;
+    --line: #6F6E68;
+    --label: #A8A79E;
+  }
+}
+
+/* ── Base ─────────────────────────────────────────────────────────────── */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+}
+
+h1, h2, p, ul, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; text-decoration: none; }
+
+::selection { background: var(--marker); color: var(--on-marker); }
+
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+[tabindex="-1"]:focus { outline: none; } /* headings that receive focus after navigation */
+
+.notice { padding: 16px 0; font-size: 15px; line-height: 1.45; color: var(--muted); }
+.notice code { font: inherit; color: var(--ink); }
+
+/* ── The highlighter ──────────────────────────────────────────────────── */
+
+.mark {
+  padding: 1px 5px;
+  margin: 0 -5px;
+  border-radius: 2px 6px 3px 5px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  background: linear-gradient(var(--marker), var(--marker)) no-repeat left center / 0% 100%;
+  transition: background-size 0.26s cubic-bezier(0.2, 0.7, 0.2, 1), color 0.26s;
+}
+
+.mark--on,
+.is-current .mark {
+  background-size: 100% 100%;
+  color: var(--on-marker);
+}
+
+.mark--wide { padding: 2px 6px; margin: 0 -6px; border-radius: 3px 7px 4px 6px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mark { transition: none; }
+}
+
+/* ── Top bar ──────────────────────────────────────────────────────────── */
+
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 62px;
+  padding: 10px 20px 0;
+}
+
+.wordmark {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 25px;
+  font-weight: 700;
+  font-stretch: 68%;
+  letter-spacing: -0.01em;
+}
+
+.bar__link,
+.back {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.back { gap: 2px; margin-left: -6px; }
+
+.bar__link,
+.back span {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+/* ── World map ────────────────────────────────────────────────────────── */
+
+.map {
+  position: relative;
+  margin: 20px 16px 12px;
+  aspect-ratio: 1000 / 434.764; /* Equal Earth between 84°N and 57°S; world-map.js draws to the same ratio */
+  container-type: inline-size;
+}
+
+.lines {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.lines__land,
+.lines__focus { fill: none; stroke-width: 1px; shape-rendering: crispEdges; }
+.lines__land { stroke: var(--line); }
+.lines__focus { stroke: var(--ink); }
+
+.marker {
+  --reach: 17px; /* how far from the place its name sits */
+  position: absolute;
+  width: 20px;
+  height: 8px;
+  margin: -4px 0 0 -10px;
+}
+
+.marker__stroke {
+  position: absolute;
+  inset: 0;
+  background: var(--marker);
+  border-radius: 2px 4px 3px 4px;
+  mix-blend-mode: multiply; /* the rows show through, as under a real highlighter */
+}
+
+.marker:nth-child(5n + 2) .marker__stroke { border-radius: 3px 2px 4px 3px; }
+.marker:nth-child(5n + 3) .marker__stroke { border-radius: 2px 4px 2px 4px; }
+.marker:nth-child(5n + 4) .marker__stroke { border-radius: 4px 2px 3px 2px; }
+.marker:nth-child(5n + 5) .marker__stroke { border-radius: 2px 3px 4px 3px; }
+
+/* A story that is chosen but not written yet: the place is underlined, not highlighted. */
+.marker--planned .marker__stroke {
+  top: 50%;
+  bottom: auto;
+  height: 2px;
+  margin-top: -1px;
+  background: var(--ink);
+  border-radius: 1px;
+  mix-blend-mode: normal;
+}
+
+.marker__dot,
+.marker__label { display: none; }
+
+.marker.is-current,
+.marker.is-hint {
+  width: 28px;
+  height: 10px;
+  margin: -5px 0 0 -14px;
+}
+
+.marker.is-current .marker__dot,
+.marker.is-hint .marker__dot {
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 50%;
+  background: #000000;
+}
+
+.marker--planned.is-hint .marker__dot { background: var(--ink); }
+
+.marker.is-current .marker__label,
+.marker.is-hint .marker__label {
+  display: block;
+  position: absolute;
+  left: calc(50% + var(--reach));
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 0 4px;
+  background: var(--paper);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+/* Near the right edge of the map the name goes to the left of the place. */
+.marker--flip.is-current .marker__label,
+.marker--flip.is-hint .marker__label { left: auto; right: calc(50% + var(--reach)); }
+
+/* While a row is pointed at, only its place is named. */
+.markers.has-hint .marker.is-current:not(.is-hint) .marker__label { display: none; }
+
+@container (min-width: 480px) {
+  .marker { --reach: 21px; width: 26px; height: 10px; margin: -5px 0 0 -13px; }
+  .marker.is-current, .marker.is-hint { width: 34px; height: 12px; margin: -6px 0 0 -17px; }
+  .marker.is-current .marker__dot, .marker.is-hint .marker__dot { width: 7px; height: 7px; margin: -3.5px 0 0 -3.5px; }
+  .marker.is-current .marker__label, .marker.is-hint .marker__label { padding: 0 5px; font-size: 14px; line-height: 20px; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .marker__stroke { mix-blend-mode: normal; }
+}
+
+/* ── List of stories ──────────────────────────────────────────────────── */
+
+.list {
+  display: flex;
+  flex-direction: column;
+  padding: 2px 20px 32px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  column-gap: 14px;
+  align-items: baseline;
+  min-height: 44px;
+  padding: 11px 0;
+}
+
+.row__year {
+  font-size: 17px;
+  font-weight: 600;
+  font-stretch: 68%;
+  font-variant-numeric: tabular-nums;
+}
+
+.row__text { display: flex; flex-direction: column; gap: 3px; }
+.row__place { font-size: 13px; font-weight: 500; color: var(--muted); }
+.row__title { font-size: 20px; font-weight: 650; font-stretch: 82%; line-height: 1.2; }
+
+.row--planned { color: var(--muted); }
+
+.row--next {
+  margin-top: 40px;
+  padding: 16px 0;
+  border-top: 1px solid var(--ink);
+}
+
+@media (hover: hover) {
+  a.row:hover .row__title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  a.row.is-current:hover .row__title { text-decoration: none; }
+  .bar__link:hover, .back:hover span, .sources a:hover, .notes__from:hover { text-decoration-thickness: 2px; }
+}
+
+/* ── Story ────────────────────────────────────────────────────────────── */
+
+.story {
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px 40px;
+}
+
+.story__head { display: flex; flex-direction: column; gap: 14px; padding-top: 26px; }
+
+.story__kicker {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.story__title,
+.notes__title {
+  font-size: 44px;
+  font-weight: 700;
+  font-stretch: 66%;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.story__lead { margin-top: 6px; font-size: 19px; font-weight: 450; line-height: 1.45; }
+
+.story__figure { display: flex; flex-direction: column; gap: 8px; padding-top: 30px; }
+.story__figure figcaption { font-size: 13px; line-height: 1.4; color: var(--muted); }
+
+.story__section { display: flex; flex-direction: column; gap: 14px; padding-top: 36px; }
+.story__section h2 { font-size: 23px; font-weight: 700; font-stretch: 74%; line-height: 1.15; }
+.story__section p { font-size: 17px; line-height: 1.6; }
+.story__section p a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+.story__takeaway { padding-top: 44px; }
+.story__takeaway p { font-size: 22px; font-weight: 600; font-stretch: 88%; line-height: 1.5; }
+
+.story__foot { display: flex; flex-direction: column; gap: 12px; padding-top: 44px; }
+.story__verified { font-size: 14px; line-height: 1.4; color: var(--muted); }
+.story__foot h2 { margin-top: 8px; font-size: 17px; font-weight: 700; font-stretch: 74%; line-height: 1.15; }
+
+.sources { display: flex; flex-direction: column; gap: 12px; }
+.sources a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 15px;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* ── Small map of a story ─────────────────────────────────────────────── */
+
+.locator { position: relative; aspect-ratio: 4 / 3; overflow: hidden; }
+.locator__place { fill: var(--marker); fill-rule: evenodd; }
+
+.locator__label {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 0 4px;
+  background: var(--paper);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  color: var(--label);
+  white-space: nowrap;
+}
+
+.locator__label--left { transform: translate(0, -50%); }
+.locator__label--right { transform: translate(-100%, -50%); }
+.locator__label--main { font-size: 14px; font-weight: 700; line-height: 20px; color: var(--ink); }
+
+/* A name placed on the highlighted place itself: black on the highlighter, like marked text. */
+.locator__label--on-place { background: var(--marker); color: var(--on-marker); }
+
+/* ── Sublinieri ───────────────────────────────────────────────────────── */
+
+.notes { padding: 22px 20px 40px; }
+.notes__title { font-size: 38px; font-stretch: 68%; line-height: 1.05; }
+.notes__sub { margin-top: 6px; font-size: 15px; line-height: 1.4; color: var(--muted); }
+.notes__sub a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.notes__list { display: flex; flex-direction: column; gap: 30px; margin-top: 30px; }
+.notes__list li { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.notes__line { font-size: 19px; font-weight: 550; font-stretch: 90%; line-height: 1.5; }
+.notes__from {
+  display: flex;
+  align-items: center;
+  min-height: 24px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* ── One column: the map and the list are one screen, what is read is another ── */
+
+@media (max-width: 899.98px) {
+  .app[data-view="home"] .pane { display: none; }
+  .app[data-view="pane"] .index { display: none; }
+}
+
+/* ── Two panes: map and list on the left, what is read on the right ───── */
+
+@media (min-width: 900px) {
+  .app { display: flex; height: 100vh; height: 100dvh; }
+
+  .index {
+    flex: 0 0 auto;
+    width: clamp(400px, 41.67vw, 600px);
+    padding: 24px 32px 24px 40px;
+    overflow-y: auto;
+  }
+
+  .index .bar { height: auto; padding: 0; }
+  .wordmark { font-size: 28px; }
+
+  .map { margin: 28px 0 0; }
+
+  .list { margin-top: 22px; padding: 0; }
+  .row { grid-template-columns: 50px minmax(0, 1fr); column-gap: 16px; padding: 9px 0; }
+  .row__text { gap: 2px; }
+  .row__title { font-size: 19px; }
+  .row--next { padding: 16px 0; max-width: 620px; }
+
+  .pane {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 60px clamp(32px, 5.5vw, 80px) 80px;
+    overflow-y: auto;
+    border-left: 1px solid var(--ink);
+  }
+
+  .pane .bar { display: none; }
+
+  .story { padding: 0; }
+  .story__head { gap: 16px; padding-top: 0; max-width: 680px; }
+  .story__kicker { font-size: 16px; }
+
+  .story__title,
+  .notes__title {
+    font-size: clamp(46px, 5vw, 72px);
+    font-stretch: 64%;
+    line-height: 0.98;
+    letter-spacing: -0.015em;
+  }
+
+  .story__lead { margin-top: 8px; max-width: 620px; font-size: 22px; }
+
+  .story__figure { padding-top: 36px; max-width: 460px; }
+  .locator__label { font-size: 13px; line-height: 18px; }
+  .locator__label--main { font-size: 15px; line-height: 22px; }
+
+  .story__section,
+  .story__foot { max-width: 620px; }
+  .story__section { padding-top: 40px; }
+  .story__section h2 { font-size: 26px; }
+  .story__section p { font-size: 18px; line-height: 1.62; }
+
+  .story__takeaway { padding-top: 48px; }
+  .story__takeaway p { font-size: 26px; }
+
+  .notes { padding: 0; max-width: 620px; }
+  .notes__sub { margin-top: 14px; font-size: 16px; }
+  .notes__list { margin-top: 40px; gap: 36px; }
+  .notes__line { font-size: 22px; }
+}
