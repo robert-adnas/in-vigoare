@@ -12,7 +12,7 @@ import { createWorldMap } from './map/world-map.js';
 import { mountLocator } from './map/locator.js';
 import { listView, storyView, notesView, messageView, storyHref, isPublished } from './views.js';
 
-const SITE = 'Încă în vigoare';
+const SITE = 'încă în vigoare';
 const LAST_READ = 'inca-in-vigoare:last-read';
 
 const app = document.getElementById('app');

@@ -75,7 +75,7 @@ export function notesView(stories) {
   const written = stories.filter(isPublished);
   return `
   <header class="bar">
-    <a class="wordmark" href="#harta">Încă în vigoare</a>
+    <a class="wordmark" href="#harta">încă în vigoare</a>
     <a class="bar__link" href="#harta">Harta</a>
   </header>
   <section class="notes">
