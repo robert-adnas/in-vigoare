@@ -113,14 +113,14 @@ Ce lipsește sunt datele și legenda. Fiecare lentilă are nevoie de o definiți
 
 `site/data/countries-50m.json` e Natural Earth la scara 1:50m, în format TopoJSON. Natural Earth desenează controlul de fapt asupra unui teritoriu, nu recunoașterea lui, cu alegeri proprii. Verificat pe fișier, punct cu punct:
 
-- Kosovo, Somaliland, Ciprul de Nord, Taiwan și Palestina sunt unități separate.
+- Taiwan, Palestina (Cisiordania și Gaza) și Kosovo sunt unități separate. Somaliland, Ciprul de Nord, ghețarul Siachen și teritoriile australiene din Oceanul Indian nu sunt: harta le unește cu Somalia, Cipru, India și Australia.
 - Crimeea e desenată la Rusia, iar Înălțimile Golan la Israel.
 - Laayoune, din Sahara Occidentală, cade în Maroc.
 - Abhazia e la Georgia, Transnistria la Moldova, Karabahul la Azerbaidjan.
 
 Pentru povești nu contează. Pentru o lentilă politică, legenda trebuie să spună asta.
 
-Cinci unități nu au cod ISO numeric și folosesc codurile Natural Earth: `KOS` (Kosovo), `SOL` (Somaliland), `CYN` (Ciprul de Nord), `IOA` (teritoriile australiene din Oceanul Indian) și `KAS` (ghețarul Siachen).
+O singură unitate nu are cod ISO numeric: Kosovo, sub codul `KOS`. Regula: o unitate e o țară cu cod ISO 3166-1 sau recunoscută de multe state (Kosovo). Restul se alipește statului de care ține, în `FOLDED_INTO` din `site/js/geo/world.js`.
 
 ## Publicare
 

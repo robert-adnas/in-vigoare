@@ -3,13 +3,20 @@
 
 import { readTopology } from './topojson.js';
 
-// Places Natural Earth draws as separate units but ISO gives no numeric code. Keys are Natural Earth's own.
+// Natural Earth draws these as separate units, but they are not countries. Each is folded into the state it belongs
+// to, so the map has no unit that is only there because of who controls the ground today.
+// Keys are Natural Earth's names; values are the ISO 3166-1 numeric code of the state they join.
+const FOLDED_INTO = {
+  'Somaliland': '706', // Somalia
+  'N. Cyprus': '196', // Cyprus
+  'Indian Ocean Ter.': '036', // Australia (Christmas and Cocos Islands)
+  'Siachen Glacier': '356', // India, which holds the glacier
+};
+
+// Kosovo has no ISO 3166-1 numeric code but is recognised by about a hundred states, so it stays a unit under
+// the code the EU and the IMF use for it. Palestine (275) and Taiwan (158) have ISO codes and are units as well.
 const CODES_WITHOUT_ISO = {
   'Kosovo': 'KOS',
-  'Somaliland': 'SOL',
-  'N. Cyprus': 'CYN',
-  'Indian Ocean Ter.': 'IOA',
-  'Siachen Glacier': 'KAS',
 };
 
 const pointCount = polygons => polygons.reduce((n, polygon) => n + polygon[0].length, 0);
@@ -17,10 +24,15 @@ const pointCount = polygons => polygons.reduce((n, polygon) => n + polygon[0].le
 /** @returns {Map<string, { key: string, name: string, polygons: Float32Array[][] }>} */
 export function buildWorld(topology) {
   const world = new Map();
+  const folded = [];
   for (const feature of readTopology(topology)('countries')) {
     const name = feature.properties.name;
+    if (FOLDED_INTO[name]) {
+      folded.push({ key: FOLDED_INTO[name], polygons: feature.polygons });
+      continue;
+    }
     const key = feature.id ?? CODES_WITHOUT_ISO[name];
-    if (!key) throw new Error(`"${name}" has no ISO code and no fallback in CODES_WITHOUT_ISO`);
+    if (!key) throw new Error(`"${name}" has no ISO code and no fallback in CODES_WITHOUT_ISO or FOLDED_INTO`);
 
     const known = world.get(key);
     if (!known) {
@@ -30,6 +42,12 @@ export function buildWorld(topology) {
       if (pointCount(feature.polygons) > pointCount(known.polygons)) known.name = name;
       known.polygons = known.polygons.concat(feature.polygons);
     }
+  }
+  // Folded last, so the state's own name always stays.
+  for (const { key, polygons } of folded) {
+    const state = world.get(key);
+    if (!state) throw new Error(`a unit is folded into "${key}", which is not in the topology`);
+    state.polygons = state.polygons.concat(polygons);
   }
   return world;
 }
