@@ -2,6 +2,7 @@
 // The key is what stories and lenses refer to (ISO 3166-1 numeric, kept as a string: "422" is Lebanon).
 
 import { readTopology } from './topojson.js';
+import { applyUnView } from './un-view.js';
 
 // Natural Earth draws these as separate units, but they are not countries. Each is folded into the state it belongs
 // to, so the map has no unit that is only there because of who controls the ground today.
@@ -49,7 +50,7 @@ export function buildWorld(topology) {
     if (!state) throw new Error(`a unit is folded into "${key}", which is not in the topology`);
     state.polygons = state.polygons.concat(polygons);
   }
-  return world;
+  return applyUnView(world);
 }
 
 /**

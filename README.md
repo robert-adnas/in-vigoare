@@ -111,12 +111,13 @@ Ce lipsește sunt datele și legenda. Fiecare lentilă are nevoie de o definiți
 
 ## Ce desenează geometria
 
-`site/data/countries-50m.json` e Natural Earth la scara 1:50m, în format TopoJSON. Natural Earth desenează controlul de fapt asupra unui teritoriu, nu recunoașterea lui, cu alegeri proprii. Verificat pe fișier, punct cu punct:
+`site/data/countries-50m.json` e Natural Earth la scara 1:50m, în format TopoJSON. Natural Earth desenează controlul de fapt asupra unui teritoriu, nu recunoașterea lui. Harta urmează perspectiva ONU acolo unde fișierul o contrazice, în `site/js/geo/un-view.js`:
 
-- Taiwan, Palestina (Cisiordania și Gaza) și Kosovo sunt unități separate. Somaliland, Ciprul de Nord, ghețarul Siachen și teritoriile australiene din Oceanul Indian nu sunt: harta le unește cu Somalia, Cipru, India și Australia.
-- Crimeea e desenată la Rusia, iar Înălțimile Golan la Israel.
-- Laayoune, din Sahara Occidentală, cade în Maroc.
-- Abhazia e la Georgia, Transnistria la Moldova, Karabahul la Azerbaidjan.
+- Crimeea e la Ucraina (inelul ei e mutat întreg de la Rusia).
+- Înălțimile Golan sunt la Siria. Tăietura e o linie dreaptă, cu eroare de câțiva kilometri.
+- Sahara Occidentală e un singur teritoriu, la sud de paralela de 27°40′ N. Partea pe care Natural Earth o dădea Marocului e mutată. Eroarea e tot de câțiva kilometri.
+
+Rămân cum le desenează Natural Earth: Abhazia la Georgia, Transnistria la Moldova, Karabahul la Azerbaidjan (toate trei coincid cu ONU). Taiwan, Palestina (Cisiordania și Gaza) și Kosovo sunt unități separate, deși cartografia ONU nu le tratează la fel (Taiwan apare acolo ca parte a Chinei); asta e alegerea proiectului. Somaliland, Ciprul de Nord, ghețarul Siachen și teritoriile australiene din Oceanul Indian nu sunt unități: harta le unește cu Somalia, Cipru, India și Australia. Granițele disputate pe care ONU nu le hotărăște (Cașmir, Hala'ib, Arunachal) rămân ca în fișier.
 
 Pentru povești nu contează. Pentru o lentilă politică, legenda trebuie să spună asta.
 
