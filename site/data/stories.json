@@ -703,6 +703,180 @@
         }
       ],
       "words": 520
+    },
+    {
+      "id": "nigeria",
+      "status": "published",
+      "year": 1979,
+      "place": "Nigeria",
+      "title": "Douăsprezece state și două treimi",
+      "country": "566",
+      "at": [
+        7.5,
+        9.1
+      ],
+      "verified": "2026-12",
+      "map": {
+        "center": [
+          8,
+          9
+        ],
+        "widthKm": 2200,
+        "caption": "Nigeria, în Africa de Vest, cu Abuja în centru.",
+        "labels": [
+          {
+            "name": "Nigeria",
+            "at": [
+              5.8,
+              7.9
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Abuja",
+            "at": [
+              7.8,
+              9.1
+            ],
+            "align": "left"
+          },
+          {
+            "name": "Kano",
+            "at": [
+              8.5,
+              12
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Benin",
+            "at": [
+              2.3,
+              9.3
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Niger",
+            "at": [
+              8.5,
+              14.6
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Camerun",
+            "at": [
+              12.8,
+              6.3
+            ],
+            "align": "center"
+          },
+          {
+            "name": "Golful Guineei",
+            "at": [
+              5,
+              3.4
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      "lead": "În 1979, Nigeria a avut un președinte ales cu „douăsprezece state și două treimi”. În 2023, a avut unul care a pierdut capitala cu o diferență mare. Ambele alegeri au ajuns la Curtea Supremă, iar întrebarea a fost aceeași: cum se numără statele, nu voturile.",
+      "sections": [
+        {
+          "heading": "Regula",
+          "html": "<p>Potrivit art. 134 din Constituția din 1999, cu mai mult de doi candidați este ales cel cu cele mai multe voturi, dar numai dacă are și cel puțin un sfert din voturile exprimate în fiecare dintre cel puțin două treimi din statele federației și din Teritoriul Capitalei Federale, Abuja. Nu se cere majoritate absolută, ci o majoritate relativă răspândită în teritoriu. Dacă nimeni nu îndeplinește ambele condiții, se organizează un nou tur. Nigeria are 36 de state, iar art. 299 prevede că Abuja se tratează ca și cum ar fi unul dintre ele.</p>"
+        },
+        {
+          "heading": "De unde vine",
+          "html": "<p>Cerința apare în decretul electoral din 1977, modificat în 1978, după care s-au ținut alegerile din 1979, și în Constituția din 1979, ambele scrise sub regim militar, la câțiva ani după războiul civil din 1967–1970. Șeful statului, generalul Murtala Muhammed, a deschis în 1975 comitetul de redactare cerând să se evite redeschiderea diviziunilor adânci ale țării, potrivit unui studiu din <em>African Issues</em>. Sursele consultate nu spun cine a propus cerința sau cu ce argument. Un articol din 2017 îl citează pe politologul Horowitz, care vede în asemenea reguli un mod de a-i face pe politicienii din grupuri diferite să se poarte mai puțin conflictual unii față de alții.</p>"
+        },
+        {
+          "heading": "Ce s-a schimbat și ce nu",
+          "html": "<p>În 1979 erau 19 state, iar două treimi din 19 înseamnă 12,67, adică douăsprezece state și două treimi. La alegerile din 11 august, Shehu Shagari a avut cele mai multe voturi, 5.688.857 (33,77%), și a depășit pragul de un sfert în 12 state. În Kano a luat 19,94%. Comisia electorală a socotit că pentru cele două treimi din al 13-lea stat ajunge două treimi dintr-un sfert, adică o șesime, circa 16,7%. Obafemi Awolowo, venit al doilea, cerea 13 state întregi. Pe 26 septembrie 1979, cu cinci zile înainte de învestirea lui Shagari, Curtea Supremă a respins apelul lui Awolowo; singurul judecător în opinie separată, Eso, a socotit că erau necesare 13 state. Constituția din 1999 a păstrat cerința și a adăugat Abuja în text, dar art. 134 nu spune nici el cum se tratează fracțiunea.</p>"
+        },
+        {
+          "heading": "De ce ține și azi",
+          "html": "<p>Pe 1 martie 2023, comisia electorală (INEC) l-a declarat câștigător pe Bola Tinubu, cu 8.794.726 de voturi, circa 36,6% din cele valide. În Abuja a avut 90.902 de voturi, sub 20% din cele exprimate, în timp ce Peter Obi a luat 281.717. Atiku Abubakar și Obi au cerut anularea alegerii, printre altele pentru că Tinubu nu trecuse de un sfert în capitală. Tribunalul pentru petiții electorale a respins argumentul pe 6 septembrie 2023. Pe 26 octombrie, Curtea Supremă a confirmat: judecătorul Okoro, care a citit hotărârea, a spus că Abuja nu are statut special, deci contează ca al 37-lea stat, iar câștigătorul nu trebuie să treacă pragul acolo.</p>"
+        },
+        {
+          "heading": "Ce explică azi",
+          "html": "<p>Cu 36 de state și Abuja, două treimi din 37 înseamnă 24,67, iar presa a scris în 2023 când 24, când 25 de state: aceeași problemă a fracțiunii de la care pornise disputa din 1979. Nu a contat, fiindcă Tinubu a depășit un sfert în circa 30 de state; a contat dacă Abuja e o condiție separată. Formula nu e doar nigeriană: Kenya cere peste jumătate din voturi și un sfert în peste jumătate dintre județe (art. 138), iar Indonezia peste 50% și 20% în peste jumătate dintre provincii (art. 6A). Regula e cea după care se va număra și scrutinul prezidențial programat pe 16 ianuarie 2027, cu 18 candidați pe lista finală a INEC.</p>"
+        }
+      ],
+      "takeaway": "Când o regulă cere sprijin în teritoriu, nu doar în voturi, disputa se mută de la câți au votat la ce se numără drept stat.",
+      "sources": [
+        {
+          "label": "Constituția Nigeriei, versiunea din 2011, art. 134 și 299, pe Constitute",
+          "url": "https://www.constituteproject.org/constitution/Nigeria_2011"
+        },
+        {
+          "label": "Curtea Supremă, hotărârea din 1979 în Awolowo v. Shagari, pe NigeriaLII",
+          "url": "https://old.nigerialii.org/ng/judgment/supreme-court/1979/49"
+        },
+        {
+          "label": "Eric Teniola în Vanguard, despre hotărârea din 1979 și o șesime din al 13-lea stat",
+          "url": "https://www.vanguardngr.com/?p=2503980"
+        },
+        {
+          "label": "African Issues, The Ethnic Trap, despre campania și alegerile din 1978–79",
+          "url": "https://www.cambridge.org/core/journals/african-issues/article/abs/ethnic-trap-notes-on-the-nigerian-campaign-and-elections-197879/E838099264F2B7426BC9D07DBA5C52C7"
+        },
+        {
+          "label": "Trzciński, în Acta Asiatica Varsoviensia, despre cerința de distribuție în Nigeria și Indonezia",
+          "url": "https://philarchive.org/archive/TRZTCS"
+        },
+        {
+          "label": "ThisDay, rezultatul declarat la 1 martie 2023",
+          "url": "https://www.thisdaylive.com/2023-03-01/updated-inec-declares-tinubu-winner-of-2023-presidential-election/"
+        },
+        {
+          "label": "Vanguard, cifrele din Abuja la alegerile din 2023",
+          "url": "https://www.vanguardngr.com/?p=2113409"
+        },
+        {
+          "label": "BusinessDay, martorii din fața tribunalului despre pragul de 25% în Abuja",
+          "url": "https://businessday.ng/politics/article/failure-to-secure-25-vote-in-fct-disqualifies-atiku-tinubu-witnesses-tell-tribunal/"
+        },
+        {
+          "label": "TheCable, hotărârea tribunalului din 6 septembrie 2023",
+          "url": "https://www.thecable.ng/?p=903199"
+        },
+        {
+          "label": "Channels TV, hotărârea Curții Supreme din 26 octombrie 2023",
+          "url": "https://www.channelstv.com/?p=779650"
+        },
+        {
+          "label": "The Guardian Nigeria, despre Abuja ca al 37-lea stat",
+          "url": "https://guardian.ng/?p=2265761"
+        },
+        {
+          "label": "TheCable, câte state ar fi trebuit în 2023: 24 și Abuja",
+          "url": "https://www.thecable.ng/?p=823258"
+        },
+        {
+          "label": "Vanguard, câte state ar fi trebuit în 2023: 25",
+          "url": "https://www.vanguardngr.com/2023/03/key-factors-that-shaped-tinubus-victory/amp/"
+        },
+        {
+          "label": "IDEA, regula din Kenya, art. 138",
+          "url": "https://www.idea.int/answer/ans9384404405548"
+        },
+        {
+          "label": "IDEA, regula din Indonezia, art. 6A",
+          "url": "https://www.idea.int/answer/ans9384812076270"
+        },
+        {
+          "label": "Channels TV, calendarul revizuit al INEC pentru 2027",
+          "url": "https://www.channelstv.com/?p=1004910"
+        },
+        {
+          "label": "Nairametrics, lista finală de 18 candidați, 12 septembrie 2026",
+          "url": "https://nairametrics.com/2026/09/12/inec-releases-final-list-of-18-presidential-candidates-for-2027-elections/"
+        }
+      ],
+      "words": 630
     }
   ]
 }
