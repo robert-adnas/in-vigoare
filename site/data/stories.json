@@ -786,15 +786,15 @@
         },
         {
           "heading": "Ce s-a schimbat și ce nu",
-          "html": "<p>În 1979 erau 19 state, iar două treimi din 19 înseamnă 12,67, adică douăsprezece state și două treimi. La alegerile din 11 august, Shehu Shagari a avut cele mai multe voturi, 5.688.857 (33,77%), și a depășit pragul de un sfert în 12 state. În Kano a luat 19,94%. Comisia electorală a socotit că pentru cele două treimi din al 13-lea stat ajunge două treimi dintr-un sfert, adică o șesime, circa 16,7%. Obafemi Awolowo, venit al doilea, cerea 13 state întregi. Pe 26 septembrie 1979, cu cinci zile înainte de învestirea lui Shagari, Curtea Supremă a respins apelul lui Awolowo; singurul judecător în opinie separată, Eso, a socotit că erau necesare 13 state. Constituția din 1999 a păstrat cerința și a adăugat Abuja în text, dar art. 134 nu spune nici el cum se tratează fracțiunea.</p>"
+          "html": "<p>În 1979 erau 19 state, iar două treimi din 19 înseamnă 12,67, adică douăsprezece state și două treimi. La alegerile din 11 august, Shehu Shagari a avut cele mai multe voturi, 5.688.857 (33,77%), și a depășit pragul de un sfert în 12 state. În Kano a luat 19,94%. Comisia electorală a socotit că pentru cele două treimi din al 13-lea stat ajunge două treimi dintr-un sfert, adică o șesime, circa 16,7%. Obafemi Awolowo, venit al doilea, cerea 13 state întregi. Pe 26 septembrie 1979, cu cinci zile înainte de învestirea lui Shagari, Curtea Supremă a respins apelul lui Awolowo; judecătorul Eso a avut opinie separată și ar fi admis apelul, socotind că erau necesare 13 state. Constituția din 1999 a păstrat cerința și a adăugat Abuja în text, dar art. 134 nu spune nici el cum se tratează fracțiunea.</p>"
         },
         {
           "heading": "De ce ține și azi",
-          "html": "<p>Pe 1 martie 2023, comisia electorală (INEC) l-a declarat câștigător pe Bola Tinubu, cu 8.794.726 de voturi, circa 36,6% din cele valide. În Abuja a avut 90.902 de voturi, sub 20% din cele exprimate, în timp ce Peter Obi a luat 281.717. Atiku Abubakar și Obi au cerut anularea alegerii, printre altele pentru că Tinubu nu trecuse de un sfert în capitală. Tribunalul pentru petiții electorale a respins argumentul pe 6 septembrie 2023. Pe 26 octombrie, Curtea Supremă a confirmat: judecătorul Okoro, care a citit hotărârea, a spus că Abuja nu are statut special, deci contează ca al 37-lea stat, iar câștigătorul nu trebuie să treacă pragul acolo.</p>"
+          "html": "<p>Pe 1 martie 2023, comisia electorală (INEC) l-a declarat câștigător pe Bola Tinubu, cu 8.794.726 de voturi, circa 36,6% din cele valide. În Abuja a avut 90.902 de voturi, sub 20% din cele exprimate, în timp ce Peter Obi a luat 281.717. Atiku Abubakar și Obi au cerut anularea alegerii, printre altele pentru că Tinubu nu trecuse de un sfert în capitală. Tribunalul pentru petiții electorale a respins argumentul pe 6 septembrie 2023. Pe 26 octombrie, Curtea Supremă a confirmat, într-un complet condus de judecătorul Inyang Okoro, că Abuja nu are statut special și că un câștigător nu trebuie să ia un sfert din voturile de acolo. Unii juriști, ca în The Guardian Nigeria, numără Abuja drept al 37-lea stat.</p>"
         },
         {
           "heading": "Ce explică azi",
-          "html": "<p>Cu 36 de state și Abuja, două treimi din 37 înseamnă 24,67, iar presa a scris în 2023 când 24, când 25 de state: aceeași problemă a fracțiunii de la care pornise disputa din 1979. Nu a contat, fiindcă Tinubu a depășit un sfert în circa 30 de state; a contat dacă Abuja e o condiție separată. Formula nu e doar nigeriană: Kenya cere peste jumătate din voturi și un sfert în peste jumătate dintre județe (art. 138), iar Indonezia peste 50% și 20% în peste jumătate dintre provincii (art. 6A). Regula e cea după care se va număra și scrutinul prezidențial programat pe 16 ianuarie 2027, cu 18 candidați pe lista finală a INEC.</p>"
+          "html": "<p>Cu 36 de state și Abuja, două treimi din 37 înseamnă 24,67, iar presa a scris în 2023 când 24, când 25 de state: aceeași problemă a fracțiunii de la care pornise disputa din 1979. Nu a contat, fiindcă Tinubu a depășit un sfert în circa 30 de state; a contat dacă Abuja e o condiție separată. Formula nu e doar nigeriană: Kenya cere peste jumătate din voturi și un sfert în peste jumătate dintre județe (art. 138), iar Indonezia peste 50% și 20% în peste jumătate dintre provincii (art. 6A). Nu am găsit nicio modificare a art. 134, deci aceasta e regula după care se va număra și scrutinul prezidențial programat pe 16 ianuarie 2027, cu 18 candidați pe lista finală a INEC din septembrie 2026.</p>"
         }
       ],
       "takeaway": "Când o regulă cere sprijin în teritoriu, nu doar în voturi, disputa se mută de la câți au votat la ce se numără drept stat.",
@@ -868,7 +868,7 @@
           "url": "https://nairametrics.com/2026/09/12/inec-releases-final-list-of-18-presidential-candidates-for-2027-elections/"
         }
       ],
-      "words": 630
+      "words": 658
     }
   ]
 }
