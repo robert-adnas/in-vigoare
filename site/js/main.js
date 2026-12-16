@@ -49,9 +49,6 @@ async function start() {
 
   try {
     world = buildWorld(await geometry);
-    // Optional, per machine: a file that is not in the repo (see .gitignore). A missing file is the normal case.
-    const local = await import('./geo/local-view.js').catch(() => null);
-    local?.applyLocalView(world);
   } catch {
     mapElement.innerHTML = '<p class="notice">Harta nu s-a încărcat.</p>';
     return;

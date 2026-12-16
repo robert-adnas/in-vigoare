@@ -15,7 +15,6 @@ map_labels:
   - Turcia | 33.6, 37.9
   - Siria | 38.6, 35.0
   - Iordania | 36.7, 30.9
-  - Israel | 34.3, 31.6 | right
   - Egipt | 30.4, 29.3
   - Cipru | 32.1, 34.95 | right
 ---
